@@ -56,6 +56,8 @@ def check(wf: dict, node_bin: str | None = None) -> dict:
     if not real:
         errors.append("E-01 no nodes")
         return {"errors": errors, "warnings": warnings, "setup": setup, "credentials": []}
+    if not str(wf.get("name") or "").strip():
+        errors.append("E-01 the workflow has no name: n8n 2.x refuses to import it")
     if len(names) != len(set(names)):
         errors.append("E-01 duplicate node names")
     ids = [n.get("id") for n in nodes if n.get("id")]

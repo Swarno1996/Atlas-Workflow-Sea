@@ -29,7 +29,7 @@ Nothing here was run with your accounts. Add your credentials, read the warnings
 
 1. Give your AI the [GTM-Atlas skill and repo](https://github.com/Swarno1996/GTM-Atlas) first: it carries the method and the rules.
 2. Point it at this repo (or `index.json`). The skill searches here before it builds anything new, adapts the closest workflow, and lints the result.
-3. Tell it about your organization using the GTM-Atlas context pack, so the workflow fits how you work.
+3. Tell it about your organization first: the [GTM-Atlas method](https://github.com/Swarno1996/GTM-Atlas/blob/main/method/README.md) walks through it in ten short steps (business, CRM, processes, interviews, outcomes), so the workflow fits how you work and has a number to beat.
 
 ## Add a workflow
 
@@ -41,4 +41,4 @@ Nothing here was run with your accounts. Add your credentials, read the warnings
 
 ## Credits and licenses
 
-The tooling and the workflows from GTM-Atlas and gtm-prospecting-engine are MIT. Community workflows keep their own license, stated in each README: most come from the awesome-n8n-templates collection compiled by Enes Cingoz (CC BY 4.0), many of them first published by their authors in the n8n.io template library; three come from the n8n-workflows collection by Zie619 (MIT). Only credential ids, pinned data and instance ids were removed. See [NOTICE.md](NOTICE.md).
+The tooling and the workflows from GTM-Atlas and gtm-prospecting-engine are MIT. Community workflows keep their own license, stated in each README: most come from the awesome-n8n-templates collection compiled by Enes Cingoz (CC BY 4.0), many of them first published by their authors in the n8n.io template library; two come from the n8n-workflows collection by Zie619 (MIT). Only credential ids, pinned data and instance ids were removed. See [NOTICE.md](NOTICE.md).
