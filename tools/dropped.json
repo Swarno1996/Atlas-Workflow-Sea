@@ -1,0 +1,198 @@
+[
+ [
+  "Autonomous AI crawler",
+  "E-02 nodes not reachable from a trigger: Add protocool to domain (URL), Add protocool to domain (text), Aggregate URLs, Convert HTML to Markdown, Filter out empty hrefs, Filter out invalid URLs, Get website (URL), Get website (text)"
+ ],
+ [
+  "Hacker News to Video Template - AlexK1919",
+  "E-02 nodes not reachable from a trigger: Dropbox, Google Drive, Instagram, LinkedIn, Microsoft OneDrive, Upload to Minio, X, YouTube"
+ ],
+ [
+  "Intelligent Web Query and Semantic Re-Ranking Flow",
+  "E-02 nodes not reachable from a trigger: Anthropic Chat Model, OpenAI Chat Model, Webhook Call"
+ ],
+ [
+  "Google analytics template",
+  "duplicate of Google analytics template"
+ ],
+ [
+  "Selenium Ultimate Scraper Workflow",
+  "E-02 nodes not reachable from a trigger: Convert to File2, Delete Session8, Get ScreenShot 2, Go on ip-api.com"
+ ],
+ [
+  "[3/3] Anomaly detection tool (crops dataset)",
+  "duplicate of [3/3] Anomaly detection tool (crops dataset)"
+ ],
+ [
+  "Supabase Insertion & Upsertion & Retrieval",
+  "E-02 nodes not reachable from a trigger: Default Data Loader, Embeddings OpenAI Insertion, Embeddings OpenAI Upserting, Google Drive, Insert Documents, Placeholder (File/Content to Upsert), Recursive Character Text Splitter1, Retrieve Rows from Table"
+ ],
+ [
+  "A Very Simple \"Human in the Loop\" Email Response System Using AI and IMAP",
+  "E-02 no trigger node"
+ ],
+ [
+  "AI Email processing autoresponder with approval (Yes/No)",
+  "E-02 no trigger node"
+ ],
+ [
+  "Effortless Email Management with AI",
+  "E-02 nodes not reachable from a trigger: DeepSeek Chat Model, Edit Fields, Email Reviewer, Email Summarization Chain, Email Trigger (IMAP), Embeddings OpenAI, Gmail, Markdown"
+ ],
+ [
+  "Summarize emails with A.I. then send to messenger",
+  "E-02 no trigger node"
+ ],
+ [
+  "create e-mail responses with fastmail and OpenAI",
+  "E-02 no trigger node"
+ ],
+ [
+  "AI Logo Sheet Extractor to Airtable",
+  "E-02 nodes not reachable from a trigger: Get Schema, Table: Attributes, Table: Tools, make it a readable list"
+ ],
+ [
+  "Create dynamic Twitter profile banner",
+  "E-02 nodes not reachable from a trigger: Fetch bg"
+ ],
+ [
+  "OpenAI-powered tweet generator",
+  "E-03 'FunctionItem' uses n8n-nodes-base.functionItem, which n8n 2.x refuses to import: rebuild it with a supported node (Code, or a chain with tools)"
+ ],
+ [
+  "Reddit AI digest",
+  "E-02 nodes not reachable from a trigger: OpenAI Summary"
+ ],
+ [
+  "Update Twitter banner using HTTP request",
+  "E-02 nodes not reachable from a trigger: Start"
+ ],
+ [
+  "AI Agent for realtime insights on meetings",
+  "E-02 nodes not reachable from a trigger: Create OpenAI thread, Create Recall bot, Create data record, Scenario 1 Start - Edit Fields"
+ ],
+ [
+  "AI Fitness Coach Strava Data Analysis and Personalized Training Insights",
+  "E-02 nodes not reachable from a trigger: Gmail, WhatsApp Business Cloud"
+ ],
+ [
+  "Complete Youtube",
+  "E-02 nodes not reachable from a trigger: find_video_data1, get_videos1, group_data1, if_longer_than_3_, loop_over_items1, response1, retrieve_data_from_memory1, save_data_to_memory1"
+ ],
+ [
+  "AI web researcher for sales",
+  "E-02 nodes not reachable from a trigger: Search Google with ScrapingBee"
+ ],
+ [
+  "AI-Powered Candidate Shortlisting Automation for ERPNext",
+  "E-02 nodes not reachable from a trigger: Txt File to Text (Example)"
+ ],
+ [
+  "AI-Powered Email Automation for Business: Summarize & Respond with RAG",
+  "E-02 nodes not reachable from a trigger: DeepSeek, DeepSeek R1, Do nothing, Email Classifier, Email Summarization Chain, Email Trigger (IMAP), Embeddings OpenAI, Markdown"
+ ],
+ [
+  "AI-Powered RAG Workflow For Stock Earnings Report Analysis",
+  "E-02 nodes not reachable from a trigger: Default Data Loader, Download File From Google Drive, Embeddings Google Gemini, List Of Files To Load (Google Sheets), Loop Over Items, Pinecone Vector Store, Recursive Character Text Splitter"
+ ],
+ [
+  "AI-powered WooCommerce Support-Agent",
+  "E-02 nodes not reachable from a trigger: Decrypt email, Encrypt email, Example encrypted email"
+ ],
+ [
+  "Advanced AI Demo (Presented at AI Developers #14 meetup)",
+  "E-02 nodes not reachable from a trigger: Anthropic Chat Model, Appointment booking agent, Book appointment, Default Data Loader, Download PDF, Embeddings OpenAI, Get calendar availability, Insert into Pinecone vector store"
+ ],
+ [
+  "Claude AI LINE Chatbot",
+  "duplicate of Claude AI Content Generator"
+ ],
+ [
+  "LangChain - Example - Code Node Example",
+  "E-03 'Custom - Wikipedia' uses @n8n/n8n-nodes-langchain.code, which n8n 2.x refuses to import: rebuild it with a supported node (Code, or a chain with tools)"
+ ],
+ [
+  "Enrich FAQ sections on your website pages at scale with AI",
+  "E-02 nodes not reachable from a trigger: HTTP Request, Webflow, Wordpress"
+ ],
+ [
+  "Generating Image Embeddings via Textual Summarisation",
+  "E-02 nodes not reachable from a trigger: Embeddings OpenAI1, Search for Image"
+ ],
+ [
+  "OpenAI Assistant workflow: uploa file, create an Assistant, chat with it!",
+  "E-02 nodes not reachable from a trigger: Create new Assistant, Get File, Upload File to OpenAI"
+ ],
+ [
+  "OpenAI Assistant with custom n8n tools",
+  "E-02 nodes not reachable from a trigger: Mapping data1"
+ ],
+ [
+  "SupportFlow Lite - Simple AI Customer Support Chatbot",
+  "duplicate of LeadPilot Lite - AI Cold Email Writer"
+ ],
+ [
+  "AI-Powered YouTube Video Summarization & Analysis",
+  "E-02 nodes not reachable from a trigger: Concatenate, Response Object, Split Out, Summarize & Analyze Transcript, Telegram, YouTube Transcript, gpt-4o-mini"
+ ],
+ [
+  "🐋DeepSeek V3 Chat & R1 Reasoning Quick Start",
+  "E-02 nodes not reachable from a trigger: AI Agent, DeepSeek, DeepSeek JSON Body, DeepSeek Raw Body, Window Buffer Memory"
+ ],
+ [
+  "🔥📈🤖 AI Agent for n8n Creators Leaderboard - Find Popular Workflows",
+  "E-02 nodes not reachable from a trigger: Ollama Chat Model"
+ ],
+ [
+  "Automate SIEM Alert Enrichment",
+  "E-02 nodes not reachable from a trigger: AI Agent1, Embeddings OpenAI, Get all Zendesk Tickets, Loop Over Items, Move on to next ticket, OpenAI Chat Model1, Qdrant Vector Store query, Structured Output Parser"
+ ],
+ [
+  "Automate testimonials in Strapi",
+  "E-02 nodes not reachable from a trigger: Analyze Tweet, Every 30 Minutes, Is Retweet or Old?, Merge Tweet Sentiment with Source, Positive Tweet Sentiment?, Search Tweets, Simplify Result, Store in Strapi"
+ ],
+ [
+  "Bitrix24 Chatbot Application",
+  "E-03 'Process Message' uses n8n-nodes-base.function, which n8n 2.x refuses to import: rebuild it with a supported node (Code, or a chain with tools)"
+ ],
+ [
+  "Generate a product image with Magic Hour",
+  "duplicate of Animate a product photo with Magic Hour"
+ ],
+ [
+  "Recover a completed video with Magic Hour",
+  "duplicate of Animate a product photo with Magic Hour"
+ ],
+ [
+  "Transcribe authorized PT-BR support calls with speaker labels using Apify",
+  "duplicate of Extract source-backed company website metadata with Apify"
+ ],
+ [
+  "ETL pipeline for text processing",
+  "E-02 no trigger node"
+ ],
+ [
+  "Send a random recipe once a day to Telegram",
+  "E-02 nodes not reachable from a trigger: Airtable2, Cron, Get recipes from API, Recipe Photo, Recipe URL, Set"
+ ],
+ [
+  "🐋🤖 DeepSeek AI Agent + Telegram + LONG TERM Memory 🧠",
+  "E-02 nodes not reachable from a trigger: DeepSeek-R1 Reasoning, Window Buffer Memory"
+ ],
+ [
+  "🤖 Telegram Messaging Agent for Text_Audio_Images",
+  "E-02 nodes not reachable from a trigger: Get Telegram Webhook Info, Get Webhook Status, Production Webhook Status, Set Webhook Production URL, Set Webhook Test URL, Telegram Token & Webhooks, Test Webhook Status"
+ ],
+ [
+  "🤖🧠 AI Agent Chatbot + LONG TERM Memory + Note Storage + Telegram",
+  "E-02 nodes not reachable from a trigger: DeepSeek-V3 Chat"
+ ],
+ [
+  "LeadBot 24h — WhatsApp AI Lead Qualification Bot",
+  "E-02 nodes not reachable from a trigger: Send Auto-Reply (WhatsApp)"
+ ],
+ [
+  "WordPress - AI Chatbot to enhance user experience - with Supabase and OpenAI",
+  "E-02 nodes not reachable from a trigger: Postgres - Create documents table, Postgres - Create workflow execution history table"
+ ]
+]

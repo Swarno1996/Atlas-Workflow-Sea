@@ -1,0 +1,1262 @@
+{
+ "AI_Research_RAG_and_Data_Analysis/Vector Database as a Big Data Analysis Tool for AI Agents [1_3 anomaly][1_2 KNN].json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Vector Database as a Big Data Analysis Tool for AI Agents [2_2 KNN].json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Vector Database as a Big Data Analysis Tool for AI Agents [2_3 - anomaly].json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Automated Hugging Face Paper Summary Fetching & Categorization Workflow.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "OpenAI_and_LLMs/Force AI to use a specific output format.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "OpenAI_and_LLMs/Actioning Your Meeting Next Steps using Transcripts and AI.json": [
+  "operations",
+  "internal-ops"
+ ],
+ "Notion/Add positive feedback messages to a table in Notion.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Telegram/Agentic Telegram AI bot with with LangChain nodes and new tools.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "OpenAI_and_LLMs/AI Agent _ Google calendar assistant using OpenAI.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "OpenAI_and_LLMs/AI agent chat.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Instagram_Twitter_Social_Media/AI agent for Instagram DM_inbox. Manychat + Open AI integration.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Airtable/AI Agent for project management and meetings with Airtable and Fireflies.json": [
+  "operations",
+  "internal-ops"
+ ],
+ "OpenAI_and_LLMs/AI agent that can scrape webpages.json": [
+  "research",
+  "web-research"
+ ],
+ "Airtable/AI Agent to chat with Airtable and analyze data.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "OpenAI_and_LLMs/AI Agent To Chat With Files In Supabase Storage.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "OpenAI_and_LLMs/AI Agent to chat with Supabase_PostgreSQL DB.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "OpenAI_and_LLMs/AI Agent to chat with you Search Console Data, using OpenAI and Postgres.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "OpenAI_and_LLMs/AI Agent with Ollama for current weather and wiki.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Google_Drive_and_Google_Sheets/Simple Expense Tracker with n8n Chat, AI Agent and Google Sheets.json": [
+  "operations",
+  "finance"
+ ],
+ "OpenAI_and_LLMs/AI Blog Writer Pipeline with Ollama.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "OpenAI_and_LLMs/AI chat with any data source (using the n8n workflow tool).json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "OpenAI_and_LLMs/AI chatbot that can search the web.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "OpenAI_and_LLMs/AI Crew to Automate Fundamental Stock Analysis - Q&A Workflow.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/AI Customer feedback sentiment analysis.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "OpenAI_and_LLMs/AI Data Extraction with Dynamic Prompts and Airtable.json": [
+  "operations",
+  "documents"
+ ],
+ "OpenAI_and_LLMs/AI Data Extraction with Dynamic Prompts and Baserow.json": [
+  "operations",
+  "documents"
+ ],
+ "Gmail_and_Email_Automation/AI Email Auto-Responder with Ollama.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "OpenAI_and_LLMs/AI Powered Web Scraping with Jina, Google Sheets and OpenAI _ the EASY way.json": [
+  "research",
+  "web-research"
+ ],
+ "AI product imagines.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "OpenAI_and_LLMs/AI Social Media Caption Creator creates social media post captions in Airtable.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Instagram_Twitter_Social_Media/AI Social Media Content Generator with Ollama.json": [
+  "marketing",
+  "social-media"
+ ],
+ "OpenAI_and_LLMs/AI Stock Image Metadata Generator.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "OpenAI_and_LLMs/AI Voice Chat using Webhook, Memory Manager, OpenAI, Google Gemini & ElevenLabs.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "OpenAI_and_LLMs/AI-Generated Summary Block for WordPress Posts.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "Telegram/AI-Powered Children_s Arabic Storytelling on Telegram.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "Telegram/AI-Powered Children_s English Storytelling on Telegram with OpenAI.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "Slack/AI-Powered Information Monitoring with OpenAI, Google Sheets, Jina AI and Slack.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/AI-Powered Social Media Amplifier.json": [
+  "marketing",
+  "social-media"
+ ],
+ "OpenAI_and_LLMs/AI_ Ask questions about any data source (using the n8n workflow retriever).json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "OpenAI_and_LLMs/AI_ Summarize podcast episode and enhance using Wikipedia.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Google_Drive_and_Google_Sheets/Airtable to Google Sheets Auto-Sync.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "Notion/Analyse papers from Hugging Face with AI and store them in Notion.json": [
+  "research",
+  "web-research"
+ ],
+ "Gmail_and_Email_Automation/Analyze & Sort Suspicious Email Contents with ChatGPT.json": [
+  "engineering",
+  "security"
+ ],
+ "Other_Integrations_and_Use_Cases/Analyze feedback and send a message on Mattermost.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Other_Integrations_and_Use_Cases/Analyze feedback using AWS Comprehend and send it to a Mattermost channel.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Gmail_and_Email_Automation/Analyze Suspicious Email Contents with ChatGPT Vision.json": [
+  "engineering",
+  "security"
+ ],
+ "Telegram/Angie, Personal AI Assistant with Telegram Voice and Text.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Other_Integrations_and_Use_Cases/Animate a product photo with Magic Hour.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "Other_Integrations_and_Use_Cases/API Schema Extractor.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "OpenAI_and_LLMs/Ask a human for help when the AI doesn_t know the answer.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "PDF_and_Document_Processing/Ask questions about a PDF using AI.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "devops/Audit a Public Page and Build an Automation Acceptance Pack.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "Google_Drive_and_Google_Sheets/Author and Publish Blog Posts From Google Sheets.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "Gmail_and_Email_Automation/Auto Categorise Outlook Emails with AI.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "WordPress/Auto-Categorize blog posts in wordpress using A.I..json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "Gmail_and_Email_Automation/Auto-label incoming Gmail messages with AI nodes.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "WordPress/Auto-Tag Blog Posts in WordPress with AI.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "WordPress/Automate Blog Creation in Brand Voice with AI.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "WordPress/Automate Content Generator for WordPress with DeepSeek R1.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "OpenAI_and_LLMs/Automate Customer Support Issue Resolution using AI Text Classifier.json": [
+  "customer-success",
+  "support"
+ ],
+ "OpenAI_and_LLMs/Automate Image Validation Tasks using AI Vision.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Notion/Automate LinkedIn Outreach with Notion and OpenAI.json": [
+  "sales",
+  "outreach-and-replies"
+ ],
+ "Other_Integrations_and_Use_Cases/Automate Pinterest Analysis & AI-Powered Content Suggestions With Pinterest API.json": [
+  "marketing",
+  "social-media"
+ ],
+ "WhatsApp/Automate Sales Meeting Prep with AI & APIFY Sent To WhatsApp.json": [
+  "sales",
+  "meetings-and-calls"
+ ],
+ "Other_Integrations_and_Use_Cases/Automate Screenshots with URLbox & Analyze them with AI.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/Automate Your RFP Process with OpenAI Assistants.json": [
+  "sales",
+  "proposals-and-rfps"
+ ],
+ "Telegram/Automated AI image analysis and response via Telegram.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Google_Drive_and_Google_Sheets/Automated End-to-End Fine-Tuning of OpenAI Models with Google Drive Integration.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Google_Drive_and_Google_Sheets/Automatic Background Removal for Images in Google Drive.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "Google_Drive_and_Google_Sheets/Automatic payment reminders from Google Sheets (Italian).json": [
+  "operations",
+  "finance"
+ ],
+ "Google_Drive_and_Google_Sheets/B2B Demo Lead Rescue Desk - Enrich Score Route and Escalate.json": [
+  "sales",
+  "inbound-and-qualification"
+ ],
+ "HR_and_Recruitment/BambooHR AI-Powered Company Policies and Benefits Chatbot.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Gmail_and_Email_Automation/Basic Automatic Gmail Email Labelling with OpenAI and Gmail API.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Bilig WorkPaper MCP formula engine for n8n agents.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Bitcoin price alert to Telegram with CoinPaprika.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "Other_Integrations_and_Use_Cases/Bitrix24 Chatbot Application Workflow example with Webhook Integration.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "PDF_and_Document_Processing/Breakdown Documents into Study Notes using Templating MistralAI and Qdrant.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Build a Financial Documents Assistant using Qdrant and Mistral.ai.json": [
+  "operations",
+  "finance"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Build a Tax Code Assistant with Qdrant, Mistral.ai and OpenAI.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Google_Drive_and_Google_Sheets/Build an OpenAI Assistant with Google Drive Integration.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Build Your Own Image Search Using AI Object Detection, CDN and ElasticSearch.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Building RAG Chatbot for Movie Recommendations with Qdrant and Open AI.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "WhatsApp/Building Your First WhatsApp Chatbot.json": [
+  "customer-success",
+  "support"
+ ],
+ "WhatsApp/Complete business WhatsApp AI-Powered RAG Chatbot using OpenAI.json": [
+  "customer-success",
+  "support"
+ ],
+ "OpenAI_and_LLMs/Suggest meeting slots using AI.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "WhatsApp/Capture WhatsApp Leads to Google Sheets with Instant Hebrew Auto-Reply.json": [
+  "sales",
+  "inbound-and-qualification"
+ ],
+ "Google_Drive_and_Google_Sheets/Chat with a Google Sheet using AI.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Chat with GitHub API Documentation_ RAG-Powered Chatbot with Pinecone & OpenAI.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "OpenAI_and_LLMs/Chat with local LLMs using n8n and Ollama.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "OpenAI_and_LLMs/Chat with OpenAI Assistant (by adding a memory).json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Chat with OpenAIs GPT via a simple Telegram Bot.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "PDF_and_Document_Processing/Chat with PDF docs using AI (quoting sources).json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Database_and_Storage/Chat with Postgresql Database.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "Google_Drive_and_Google_Sheets/Chat with your event schedule from Google Sheets in Telegram.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Other_Integrations_and_Use_Cases/ChatGPT Automatic Code Review in Gitlab MR.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "Forms_and_Surveys/Check a company in seven EU business registers from a form.json": [
+  "sales",
+  "prospecting-and-enrichment"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Analyze tradingview.com charts with Chrome extension, N8N and OpenAI.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Gmail_and_Email_Automation/Classify lemlist replies using OpenAI and automate reply handling.json": [
+  "sales",
+  "outreach-and-replies"
+ ],
+ "Other_Integrations_and_Use_Cases/Classify new bugs in Linear with OpenAI_s GPT-4 and move them to the right team.json": [
+  "product",
+  "product-feedback"
+ ],
+ "OpenAI_and_LLMs/Claude AI Content Generator.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "OpenAI_and_LLMs/Claude AI Morning Brief.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "OpenAI_and_LLMs/Claude Smart Webhook AI Router.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "Other_Integrations_and_Use_Cases/ClientFlow Lite - Client Onboarding Automation.json": [
+  "customer-success",
+  "onboarding-and-retention"
+ ],
+ "Gmail_and_Email_Automation/Compose reply draft in Gmail with OpenAI Assistant.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "Gmail_and_Email_Automation/Modular & Customizable AI-Powered Email Routing_ Text Classifier for eCommerce.json": [
+  "customer-success",
+  "support"
+ ],
+ "OpenAI_and_LLMs/Generate 9_16 Images from Content and Brand Guidelines.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "Forms_and_Surveys/Conversational Interviews with AI Agents and n8n Forms.json": [
+  "research",
+  "web-research"
+ ],
+ "PDF_and_Document_Processing/Convert Markdown into a branded PDF with a table of contents using PDFMint.json": [
+  "operations",
+  "documents"
+ ],
+ "PDF_and_Document_Processing/Convert URL HTML to Markdown Format and Get Page Links.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/Create a Branded AI-Powered Website Chatbot.json": [
+  "customer-success",
+  "support"
+ ],
+ "Other_Integrations_and_Use_Cases/Create and send Pennylane invoices from webhook data.json": [
+  "operations",
+  "finance"
+ ],
+ "Other_Integrations_and_Use_Cases/Create, update, and get a profile in Humantic AI.json": [
+  "sales",
+  "prospecting-and-enrichment"
+ ],
+ "Slack/Creating a AI Slack Bot with Google Gemini.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Customer Insights with Qdrant, Python and Information Extractor.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Slack/Customer Support Channel and Ticketing System with Slack and Linear.json": [
+  "customer-success",
+  "support"
+ ],
+ "PDF_and_Document_Processing/CV Resume PDF Parsing with Multimodal Vision AI.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "HR_and_Recruitment/CV Screening with OpenAI.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Gmail_and_Email_Automation/Daily AI digest of unread emails to Telegram (Italian).json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "Gmail_and_Email_Automation/Daily Email Notification.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "OpenAI_and_LLMs/Daily meetings summarization with Gemini AI.json": [
+  "operations",
+  "internal-ops"
+ ],
+ "OpenAI_and_LLMs/Daily Podcast Summary.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "OpenAI_and_LLMs/DaoXE Multi-Model Chat with Automatic Fallback.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/DataForge Lite - AI URL Data Extractor.json": [
+  "research",
+  "web-research"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Deduplicate Scraping AI Grants for Eligibility using AI.json": [
+  "research",
+  "web-research"
+ ],
+ "devops/Detect Empty Workflow Outputs with an Optional Keptick Receipt.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "OpenAI_and_LLMs/Detect hallucinations using specialised Ollama model bespoke-minicheck.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Telegram/Detect toxic language in Telegram messages.json": [
+  "engineering",
+  "security"
+ ],
+ "Other_Integrations_and_Use_Cases/Deterministic Exact-Match Quote Guard for AI and OCR Inputs.json": [
+  "operations",
+  "documents"
+ ],
+ "Discord/Discord AI-powered bot.json": [
+  "customer-success",
+  "support"
+ ],
+ "devops/disk-space-watchdog.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "devops/docker-compose-controller.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "OpenAI_and_LLMs/📚 Auto-generate documentation for n8n workflows with GPT and Docsify.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "OpenAI_and_LLMs/Dynamically generate a webpage from user request using OpenAI Structured Output.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "OpenAI_and_LLMs/Easy Image Captioning with Gemini 1.5 Pro.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Forms_and_Surveys/Email Subscription Service with n8n Forms, Airtable and AI.json": [
+  "marketing",
+  "email-and-campaigns"
+ ],
+ "Gmail_and_Email_Automation/Email Summary Agent.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "Other_Integrations_and_Use_Cases/Enhance Customer Chat by Buffering Messages with Twilio and Redis.json": [
+  "customer-success",
+  "support"
+ ],
+ "Slack/Enhance Security Operations with the Qualys Slack Shortcut Bot!.json": [
+  "engineering",
+  "security"
+ ],
+ "Google_Drive_and_Google_Sheets/Enrich a Google Sheet of companies with EU business register data.json": [
+  "sales",
+  "prospecting-and-enrichment"
+ ],
+ "Slack/Enrich Pipedrive_s Organization Data with OpenAI GPT-4o & Notify it in Slack.json": [
+  "sales",
+  "prospecting-and-enrichment"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Enrich Property Inventory Survey with Image Recognition and AI Agent.json": [
+  "operations",
+  "internal-ops"
+ ],
+ "PDF_and_Document_Processing/Extract and process information directly from PDF using Claude and Gemini.json": [
+  "operations",
+  "documents"
+ ],
+ "PDF_and_Document_Processing/Invoice data extraction with human-in-the-loop validation and auto-training using Cradl AI.json": [
+  "operations",
+  "documents"
+ ],
+ "PDF_and_Document_Processing/Extract data from resume and create PDF with Gotenberg.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Extract insights & analyse YouTube comments via AI Agent chat.json": [
+  "marketing",
+  "social-media"
+ ],
+ "PDF_and_Document_Processing/Extract license plate number from image uploaded via an n8n form.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "OpenAI_and_LLMs/Extract personal data with self-hosted LLM Mistral NeMo.json": [
+  "operations",
+  "documents"
+ ],
+ "Other_Integrations_and_Use_Cases/Extract source-backed company website metadata with Apify.json": [
+  "sales",
+  "prospecting-and-enrichment"
+ ],
+ "Gmail_and_Email_Automation/Extract spending history from gmail to google sheet.json": [
+  "operations",
+  "finance"
+ ],
+ "PDF_and_Document_Processing/Extract text from PDF and image using Vertex AI (Gemini) into CSV.json": [
+  "operations",
+  "documents"
+ ],
+ "PDF_and_Document_Processing/Extract, validate and post supplier invoices with AI and route exceptions for review.json": [
+  "operations",
+  "finance"
+ ],
+ "PDF_and_Document_Processing/Fill PDF with JustFill.json": [
+  "operations",
+  "documents"
+ ],
+ "Instagram_Twitter_Social_Media/FlowScribe Lite - AI Content Repurposing 4 Platforms.json": [
+  "marketing",
+  "social-media"
+ ],
+ "OpenAI_and_LLMs/Flux AI Image Generator.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "Google_Drive_and_Google_Sheets/Flux Dev Image Generation (Fal.ai) to Google Drive.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "OpenAI_and_LLMs/🎨 Interactive Image Editor with FLUX.1 Fill Tool for Inpainting.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "OpenAI_and_LLMs/GCF Token Optimization for LLM Tool Responses.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Forms_and_Surveys/Tunova - Generate a song from a form.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "Other_Integrations_and_Use_Cases/Tunova - Generate a song via webhook.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "OpenAI_and_LLMs/Generate audio from text using OpenAI and Webhook _ Text to Speech Workflow.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "OpenAI_and_LLMs/Generate content with AI agents through a QA gate and human approval before publishing.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "Instagram_Twitter_Social_Media/Generate Instagram Content from Top Trends with AI Image Generation.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Other_Integrations_and_Use_Cases/Generate Seedance videos with Vancine API and bounded polling.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Generate SEO Seed Keywords Using AI.json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "Database_and_Storage/Generate SQL queries from schema only - AI-powered.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "OpenAI_and_LLMs/Generate Text-to-Speech Using Elevenlabs via API.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Airtable/Get Airtable data via AI and Obsidian Notes.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "devops/GitHub Stars and Dev.to Engagement Monitor.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "Other_Integrations_and_Use_Cases/glasp-highlights-export-workflow.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Gmail_and_Email_Automation/Gmail AI Auto-Responder_ Create Draft Replies to incoming emails.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Send Google analytics data to A.I. to analyze then save results in Baserow.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Create a Google Analytics Data Report with AI and sent it to E-Mail and Telegram.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "Instagram_Twitter_Social_Media/Grounded Article to Thread and LinkedIn Post.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Other_Integrations_and_Use_Cases/Hacker News Throwback Machine - See What Was Hot on This Day, Every Year!.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "Other_Integrations_and_Use_Cases/Handling Appointment Leads and Follow-up With Twilio, Cal.com and AI.json": [
+  "sales",
+  "meetings-and-calls"
+ ],
+ "Airtable/Handling Job Application Submissions with AI and n8n Forms.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Hacker News Job Listing Scraper and Parser.json": [
+  "research",
+  "competitor-and-market"
+ ],
+ "HR_and_Recruitment/HR & IT Helpdesk Chatbot with Audio Transcription.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "HR_and_Recruitment/HR Job Posting and Evaluation with AI.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "OpenAI_and_LLMs/AI Automated HR Workflow for CV Analysis and Candidate Evaluation.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Telegram/Image Creation with OpenAI and Telegram.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "OpenAI_and_LLMs/Configure your own Image Creation API Using OpenAI DALLE-3.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Gmail_and_Email_Automation/Inbox Rail Audit - Gmail payment rails to Google Sheets.json": [
+  "operations",
+  "finance"
+ ],
+ "Gmail_and_Email_Automation/InboxZero Lite - AI Email Classifier.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "Other_Integrations_and_Use_Cases/Integrating AI with Open-Meteo API for Enhanced Weather Forecasting.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Internship Informer.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Other_Integrations_and_Use_Cases/Introduction to the HTTP Tool.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "PDF_and_Document_Processing/Invoice data extraction with LlamaParse and OpenAI.json": [
+  "operations",
+  "finance"
+ ],
+ "Other_Integrations_and_Use_Cases/Issue a verifiable certificate (Attestify).json": [
+  "operations",
+  "documents"
+ ],
+ "Slack/IT Ops AI SlackBot Workflow - Chat with your knowledge base.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "Other_Integrations_and_Use_Cases/KB Tool - Confluence Knowledge Base.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Other_Integrations_and_Use_Cases/Komos Regulated Browser Ops Task Queue.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "OpenAI_and_LLMs/Custom LangChain agent written in JavaScript.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Other_Integrations_and_Use_Cases/Latchshot — capture a public webpage.json": [
+  "research",
+  "web-research"
+ ],
+ "Gmail_and_Email_Automation/LeadPilot Lite - AI Cold Email Writer.json": [
+  "sales",
+  "outreach-and-replies"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Learn Anything from HN - Get Top Resource Recommendations from Hacker News.json": [
+  "research",
+  "web-research"
+ ],
+ "Other_Integrations_and_Use_Cases/LINE Assistant with Google Calendar and Gmail Integration.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "devops/linux-update-via-webhook.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Live Web Research Agent with Superhighway.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/Fetch Dynamic Prompts from GitHub and Auto-Populate n8n Expressions in Prompt.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Make OpenAI Citation for File Retrieval RAG.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "PDF_and_Document_Processing/Manipulate PDF with Adobe developer API.json": [
+  "operations",
+  "documents"
+ ],
+ "Gmail_and_Email_Automation/Microsoft Outlook AI Email Assistant with contact support from Monday and Airtable.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "OpenAI_and_LLMs/Chat Assistant (OpenAI assistant) with Postgres Memory And API Calling Capabalities.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Database_and_Storage/MongoDB AI Agent - Intelligent Movie Recommendations.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Instagram_Twitter_Social_Media/Monitor X Search with Xquik.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Other_Integrations_and_Use_Cases/Monthly Spotify Track Archiving and Playlist Classification.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "devops/n8n-failed-execution-doctor.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "devops/n8n Silent Workflow Check.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "OpenAI_and_LLMs/Narrating over a Video using Multimodal AI.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Scrape and summarize posts of a news site without RSS feed using AI and save them to a NocoDB.json": [
+  "research",
+  "web-research"
+ ],
+ "Notion/Notion AI Assistant Generator.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Notion/Notion knowledge base AI assistant.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Notion/Notion to Pinecone Vector Store Integration.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Other_Integrations_and_Use_Cases/Obsidian Notes Read Aloud using AI_ Available as a Podcast Feed.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "OpenAI_and_LLMs/Ollama_Basic_Workflow.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Open Deep Research - AI-Powered Autonomous Research Workflow.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/Personal Shopper Chatbot for WooCommerce with RAG using Google Drive and openAI.json": [
+  "sales",
+  "ecommerce"
+ ],
+ "OpenAI_and_LLMs/OpenAI examples_ ChatGPT, DALLE-2, Whisper-1 – 5-in-1.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Instagram_Twitter_Social_Media/OpenAI-powered tweet generator.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Other_Integrations_and_Use_Cases/Optimize & Update Printify Title and Description Workflow.json": [
+  "sales",
+  "ecommerce"
+ ],
+ "OpenAI_and_LLMs/Organise Your Local File Directories With AI.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "Discord/Post New Live Tennis Matches to Discord on a Schedule.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "Instagram_Twitter_Social_Media/Post New YouTube Videos to X.json": [
+  "marketing",
+  "social-media"
+ ],
+ "PDF_and_Document_Processing/Prepare CSV files with GPT-4.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "Other_Integrations_and_Use_Cases/Process store orders from webhook to supplier, shipping, CRM and ERP with stock checks.json": [
+  "operations",
+  "orders-and-fulfilment"
+ ],
+ "OpenAI_and_LLMs/Prompt-based Object Detection with Gemini 2.0.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "OpenAI_and_LLMs/Proxmox AI Agent with n8n and Generative AI Integration.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "Instagram_Twitter_Social_Media/Publish one video natively to TikTok Instagram and YouTube with PostWire.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Google_Drive_and_Google_Sheets/Qualify new leads in Google Sheets via OpenAI_s GPT-4.json": [
+  "sales",
+  "inbound-and-qualification"
+ ],
+ "Other_Integrations_and_Use_Cases/Qualify replies from Pipedrive persons with AI.json": [
+  "sales",
+  "outreach-and-replies"
+ ],
+ "WhatsApp/Qualify WhatsApp leads with an AI agent on the Meta Cloud API with handoff and follow-ups.json": [
+  "sales",
+  "inbound-and-qualification"
+ ],
+ "Forms_and_Surveys/Qualifying Appointment Requests with AI & n8n Forms.json": [
+  "sales",
+  "meetings-and-calls"
+ ],
+ "OpenAI_and_LLMs/Query n8n Credentials with AI SQL Agent.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Query Perplexity AI from your n8n workflows.json": [
+  "research",
+  "web-research"
+ ],
+ "Google_Drive_and_Google_Sheets/RAG Chatbot for Company Documents using Google Drive and Gemini.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Google_Drive_and_Google_Sheets/RAG_Context-Aware Chunking _ Google Drive to Pinecone via OpenRouter & Gemini.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "WhatsApp/Receive and Send Messages Across WhatsApp, Instagram and Facebook Messenger with Fiwano.json": [
+  "customer-success",
+  "support"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Reconcile Rent Payments with Local Excel Spreadsheet and OpenAI.json": [
+  "operations",
+  "finance"
+ ],
+ "PDF_and_Document_Processing/Remove Personally Identifiable Information (PII) from CSV Files with OpenAI.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "Other_Integrations_and_Use_Cases/Resilient REST API Sync with Retries, Validation, and Sanitized Errors.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "WhatsApp/Respond to WhatsApp Messages with AI Like a Pro!.json": [
+  "customer-success",
+  "support"
+ ],
+ "Telegram/ResumeBot.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Other_Integrations_and_Use_Cases/Route spend requests to approvers by threshold with deputies, reminders and escalation.json": [
+  "operations",
+  "finance"
+ ],
+ "Telegram/RSS Keyword Alert to Telegram.json": [
+  "research",
+  "web-research"
+ ],
+ "Other_Integrations_and_Use_Cases/Run month end close checks and send a management pack with AI commentary.json": [
+  "operations",
+  "finance"
+ ],
+ "OpenAI_and_LLMs/Score inbound leads with AI, reply by SMS or WhatsApp, book calendar slots and alert sales.json": [
+  "sales",
+  "inbound-and-qualification"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Scrape and summarize webpages with AI.json": [
+  "research",
+  "web-research"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Scrape Trustpilot Reviews with DeepSeek, Analyze Sentiment with OpenAI.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Google_Drive_and_Google_Sheets/Screen Applicants With AI, notify HR and save them in a Google Sheet.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Gmail_and_Email_Automation/Send a ChatGPT email reply and save responses to Google Sheets.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "Discord/Send daily translated Calvin and Hobbes Comics to Discord.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "WhatsApp/Send Escalating WhatsApp Invoice Reminders from Google Sheets (Hebrew).json": [
+  "operations",
+  "finance"
+ ],
+ "Gmail_and_Email_Automation/Send specific PDF attachments from Gmail to Google Drive using OpenAI.json": [
+  "productivity",
+  "email-and-calendar"
+ ],
+ "Slack/Sentiment Analysis Tracking on Support Issues with Linear and Slack.json": [
+  "customer-success",
+  "support"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Summarize SERPBear data with AI (via Openrouter) and save it to Baserow.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "Discord/Share YouTube Videos with AI Summaries on Discord.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Other_Integrations_and_Use_Cases/Signed Webhook HMAC Guard with Timestamp Window.json": [
+  "engineering",
+  "security"
+ ],
+ "Other_Integrations_and_Use_Cases/Siri AI Agent_ Apple Shortcuts powered voice template.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Slack/Slack slash commands AI Chat Bot.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Instagram_Twitter_Social_Media/Social Media Analysis and Automated Email Generation.json": [
+  "marketing",
+  "social-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/SocialPulse Lite - Reddit Trend Monitor.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Instagram_Twitter_Social_Media/Speed Up Social Media Banners With BannerBear.com.json": [
+  "marketing",
+  "creative-and-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Spot Workplace Discrimination Patterns with AI.json": [
+  "operations",
+  "hr-and-recruiting"
+ ],
+ "Notion/Store Notion_s Pages as Vector Documents into Supabase with OpenAI.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Google_Drive_and_Google_Sheets/Summarize Google Sheets form feedback via OpenAI_s GPT-4.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Google_Drive_and_Google_Sheets/Summarize the New Documents from Google Drive and Save Summary in Google Sheet.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "OpenAI_and_LLMs/Summarize YouTube Videos from Transcript.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Survey Insights with Qdrant, Python and Information Extractor.json": [
+  "customer-success",
+  "feedback-and-reviews"
+ ],
+ "Other_Integrations_and_Use_Cases/Synthetic Candidate Intake Reliability Harness.json": [
+  "engineering",
+  "integration-patterns"
+ ],
+ "Database_and_Storage/Talk to your SQLite database with a LangChain AI Agent.json": [
+  "revops",
+  "data-and-sync"
+ ],
+ "Telegram/TeleBot_KnowledgeHub.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Telegram/Telegram AI bot assistant_ ready-made template for voice & text messages.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Telegram AI bot with LangChain nodes.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Telegram AI Bot_ NeurochainAI Text & Image - NeurochainAI Basic API Integration.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Telegram/Telegram AI Chatbot.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Telegram AI Support Bot with Conversation Memory.json": [
+  "customer-success",
+  "support"
+ ],
+ "Telegram/Telegram Bot with Supabase memory and OpenAI assistant integration.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "Telegram/Telegram chat with PDF.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Telegram/Telegram to Spotify with OpenAI.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "OpenAI_and_LLMs/🚀 Local Multi-LLM Testing & Performance Tracker.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Other_Integrations_and_Use_Cases/Text automations using Apple Shortcuts.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "OpenAI_and_LLMs/Convert text to speech with OpenAI.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "PDF_and_Document_Processing/Transcribing Bank Statements To Markdown Using Gemini Vision AI.json": [
+  "operations",
+  "finance"
+ ],
+ "OpenAI_and_LLMs/Transform Image to Lego Style Using Line and Dall-E.json": [
+  "productivity",
+  "personal-and-fun"
+ ],
+ "OpenAI_and_LLMs/Translate audio using AI.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "Telegram/Translate Telegram audio messages with AI (55 supported languages).json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Other_Integrations_and_Use_Cases/Transport_Request_Intake_Lite.json": [
+  "operations",
+  "orders-and-fulfilment"
+ ],
+ "Notion/Turn Emails into AI-Enhanced Tasks in Notion (Multi-User Support) with Gmail, Airtable and Softr.json": [
+  "operations",
+  "internal-ops"
+ ],
+ "Instagram_Twitter_Social_Media/Twitter Virtual AI Influencer.json": [
+  "marketing",
+  "social-media"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Summarize Umami data with AI (via Openrouter) and save it to Baserow.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "Google_Drive_and_Google_Sheets/Upload to Instagram and Tiktok from Google Drive.json": [
+  "marketing",
+  "social-media"
+ ],
+ "Notion/Upsert huge documents in a vector store with Supabase and Notion.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "devops/uptime-ping-alert.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "Other_Integrations_and_Use_Cases/Use AI to organize your Todoist Inbox.json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "OpenAI_and_LLMs/Use OpenRouter in n8n versions _1.78.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Other_Integrations_and_Use_Cases/Using External Workflows as Tools in n8n.json": [
+  "ai-building-blocks",
+  "model-patterns"
+ ],
+ "Other_Integrations_and_Use_Cases/UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports.json": [
+  "marketing",
+  "web-analytics"
+ ],
+ "Airtable/vAssistant for Hubspot Chat using OpenAi and Airtable.json": [
+  "customer-success",
+  "support"
+ ],
+ "Slack/Venafi Cloud Slack Cert Bot.json": [
+  "engineering",
+  "security"
+ ],
+ "Google_Drive_and_Google_Sheets/✨ Vision-Based AI Agent Scraper - with Google Sheets, ScrapingBee, and Gemini.json": [
+  "research",
+  "web-research"
+ ],
+ "AI_Research_RAG_and_Data_Analysis/Visual Regression Testing with Apify and AI Vision Model.json": [
+  "engineering",
+  "devops-and-monitoring"
+ ],
+ "Other_Integrations_and_Use_Cases/Visualize your SQL Agent queries with OpenAI and Quickchart.io.json": [
+  "revops",
+  "reporting-and-analytics"
+ ],
+ "OpenAI_and_LLMs/AI Voice Chatbot with ElevenLabs & OpenAI for Customer Service and Restaurants.json": [
+  "ai-building-blocks",
+  "rag-and-knowledge"
+ ],
+ "Other_Integrations_and_Use_Cases/VoiceAgent Lite - Phone Call Logger.json": [
+  "sales",
+  "meetings-and-calls"
+ ],
+ "Other_Integrations_and_Use_Cases/Watch competitor hiring across four ATS job boards.json": [
+  "research",
+  "competitor-and-market"
+ ],
+ "Google_Drive_and_Google_Sheets/Website leads to Google Sheets with Telegram alert and auto-reply (Italian).json": [
+  "sales",
+  "inbound-and-qualification"
+ ],
+ "Gmail_and_Email_Automation/Website-Grounded Cold Email Writer.json": [
+  "sales",
+  "outreach-and-replies"
+ ],
+ "PDF_and_Document_Processing/Transcribe Audio Files, Summarize with GPT-4, and Store in Notion.json": [
+  "ai-building-blocks",
+  "vision-and-media"
+ ],
+ "WordPress/Write a WordPress post with AI (starting from a few keywords).json": [
+  "marketing",
+  "content-and-seo"
+ ],
+ "OpenAI_and_LLMs/YouTube Transcript to Executive Summary (Free).json": [
+  "productivity",
+  "messaging-and-notes"
+ ],
+ "Other_Integrations_and_Use_Cases/Zoom AI Meeting Assistant creates mail summary, ClickUp tasks and follow-up call.json": [
+  "sales",
+  "meetings-and-calls"
+ ],
+ "Gmail_and_Email_Automation/📈 Receive Daily Market News from FT.com to your Microsoft outlook inbox.json": [
+  "research",
+  "web-research"
+ ],
+ "OpenAI_and_LLMs/🔐🦙🤖 Private & Local Ollama Self-Hosted AI Assistant.json": [
+  "ai-building-blocks",
+  "agents-and-chatbots"
+ ],
+ "OpenAI_and_LLMs/🤖🧑_💻 AI Agent for Top n8n Creators Leaderboard Reporting.json": [
+  "revops",
+  "reporting-and-analytics"
+ ]
+}

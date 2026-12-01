@@ -1,0 +1,53 @@
+# Prepare CSV files with GPT-4
+
+This is a helper workflow to create 3 CSV files Feel free to adapt as needed Some mock data from GPT is pinned for convenience These 2 nodes fix an issue with BOM bytes in the beginning of the file.
+
+**Function:** Revenue operations and data / data and sync  
+**Tool:** n8n  
+**Trigger:** manualTrigger  
+**Apps:** OpenAI, SpreadsheetFile  
+**AI:** none  
+**Credentials to create:** openAiApi  
+**Checked:** lint and import
+
+```mermaid
+flowchart LR
+    n0(["When clicking Execute Workflow"]):::trig
+    n1["OpenAI"]:::act
+    n2["Split In Batches"]:::act
+    n3["Parse JSON"]:::act
+    n4["Make JSON Table"]:::act
+    n5["Convert to CSV"]:::act
+    n6["Save to Disk"]:::act
+    n7["Strip UTF BOM bytes"]:::act
+    n8["Create valid binary"]:::act
+    n1 --> n2
+    n3 --> n4
+    n6 --> n2
+    n5 --> n7
+    n4 --> n5
+    n2 --> n3
+    n8 --> n6
+    n7 --> n8
+    n0 --> n1
+    classDef trig fill:#efe5cf,stroke:#2a2018,color:#2a2018
+    classDef dec fill:#fff8e8,stroke:#9a2a1c,color:#2a2018
+    classDef code fill:#e6efe9,stroke:#2f5d50,color:#1d332c
+    classDef store fill:#e9e4f2,stroke:#4b3d78,color:#2a2240
+    classDef sub fill:#e3edf5,stroke:#2b4f6e,color:#1c3247
+    classDef ai fill:#f6e7e1,stroke:#9a2a1c,color:#3d1a12
+    classDef act fill:#ffffff,stroke:#6b5f50,color:#2a2018
+```
+
+## Before you run it
+
+The GTM-Atlas linter flags these; fix them for production use:
+
+- E-04 'OpenAI' carries a credential id from another instance; reselect it after import
+- E-03 'Convert to CSV' uses deprecated node spreadsheetFile: use extractFromFile or convertToFile
+
+## Credit
+
+community n8n template, from the awesome-n8n-templates collection by Enes Cingoz (CC BY 4.0); many first published in the n8n.io template library. Original: https://github.com/enescingoz/awesome-n8n-templates/blob/main/PDF_and_Document_Processing/Prepare%20CSV%20files%20with%20GPT-4.json
+
+License: CC BY 4.0. Changes here: credential ids, pinned data and instance ids removed; nothing else.
