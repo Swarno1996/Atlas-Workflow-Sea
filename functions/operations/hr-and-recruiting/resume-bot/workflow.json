@@ -3861,7 +3861,7 @@
   "meta": {
     "templateCredsSetupCompleted": true
   },
+  "name": "Resume Bot",
   "active": false,
-  "tags": [],
-  "name": "Resume Bot"
+  "tags": []
 }

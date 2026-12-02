@@ -713,8 +713,8 @@
       ]
     }
   },
+  "name": "Notion AI Assistant Generator",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Notion AI Assistant Generator"
+  "meta": {}
 }

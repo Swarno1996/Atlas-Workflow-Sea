@@ -467,7 +467,7 @@
       ]
     }
   },
+  "name": "Classify lemlist replies using OpenAI and automate reply handling",
   "active": false,
-  "tags": [],
-  "name": "Classify lemlist replies using OpenAI and automate reply handling"
+  "tags": []
 }

@@ -165,6 +165,9 @@ def main():
     overrides = json.loads((ROOT / "tools" / "overrides.json").read_text()) if (ROOT / "tools" / "overrides.json").exists() else {}
 
     candidates = []
+    # which flows really ran end to end in n8n (GTM-Atlas tests/e2e/run_e2e.py, gtm-prospecting-engine tests/e2e_n8n.py)
+    ATLAS_E2E = {"GTM-02", "GTM-03", "GTM-04", "GTM-08", "GTM-12"}
+    PE_E2E = {"01", "02", "03"}
     # 1. GTM-Atlas flows (MIT, built and tested)
     for p in sorted((atlas / "flows").glob("*/workflow.json")):
         wf = json.loads(p.read_text())
@@ -175,9 +178,11 @@ def main():
                    "GTM-08": ("sales", "meetings-and-calls"), "GTM-09": ("customer-success", "onboarding-and-retention"),
                    "GTM-10": ("sales", "meetings-and-calls"), "GTM-11": ("revops", "reporting-and-analytics"), "GTM-12": ("research", "competitor-and-market")}[fid]
         readme = (p.parent / "README.md").read_text().split("\n")[2]
+        e2e = fid in ATLAS_E2E
         candidates.append(dict(wf=wf, title=wf["name"], desc=readme, fn=fn, sub=sub, tool="n8n", origin="gtm-atlas",
-                               credit="GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run",
-                               url=f"https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/{p.parent.name}", license="MIT", tested="unit and e2e"))
+                               credit="GTM-Atlas (MIT), logic tested with fixtures" + (" and run end to end in n8n" if e2e else ""),
+                               url=f"https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/{p.parent.name}", license="MIT",
+                               tested="unit and e2e" if e2e else "unit and import"))
     # 2. gtm-prospecting-engine (MIT)
     pe = src / "Swarno1996_gtm-prospecting-engine"
     pe_map = {"01": ("sales", "prospecting-and-enrichment"), "02": ("sales", "meetings-and-calls"), "03": ("revops", "reporting-and-analytics"), "04": ("revops", "reliability")}
@@ -186,7 +191,8 @@ def main():
         fn, sub = pe_map[p.name[:2]]
         candidates.append(dict(wf=wf, title=wf["name"], desc=describe_from_notes(wf) or wf["name"], fn=fn, sub=sub, tool="n8n",
                                origin="gtm-prospecting-engine", credit="gtm-prospecting-engine by Swarnadeep Bhattacharya (MIT); needs the engine server",
-                               url=f"https://github.com/Swarno1996/gtm-prospecting-engine/blob/main/n8n/{p.name}", license="MIT", tested="unit and e2e"))
+                               url=f"https://github.com/Swarno1996/gtm-prospecting-engine/blob/main/n8n/{p.name}", license="MIT",
+                               tested="engine tested, e2e" if p.name[:2] in PE_E2E else "engine tested, import"))
     # 3. the CC BY 4.0 template collection
     aw = src / "enescingoz_awesome-n8n-templates"
     am = awesome_meta(aw)
@@ -205,6 +211,7 @@ def main():
         desc = m.get("description") or describe_from_notes(wf) or title
         if re.match(r"^(\d|step|replace|set ?up|trigger|go to|get your|credentials|change to|add direct|this webhook|settings|sub-workflow|chat trigger|webhook|n8n workflow|important)", desc, re.I) or len(desc) < 25:
             desc = f"{title}. See the sticky notes in the workflow for setup."
+        wf["name"] = wf.get("name") or title  # n8n 2.x refuses a workflow without a name; the linter checks for it
         types = [n.get("type", "") for n in wf["nodes"]]
         fn, sub = classify(title, desc, m.get("department"), rel.split("/")[0].replace("_", " "), types)
         candidates.append(dict(wf=wf, title=title, desc=desc, fn=fn, sub=sub, tool="n8n", origin="community templates",

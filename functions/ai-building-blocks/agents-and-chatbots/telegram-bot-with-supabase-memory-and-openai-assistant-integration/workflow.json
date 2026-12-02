@@ -524,8 +524,8 @@
       ]
     }
   },
+  "name": "Telegram Bot with Supabase memory and OpenAI assistant integration",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Telegram Bot with Supabase memory and OpenAI assistant integration"
+  "meta": {}
 }

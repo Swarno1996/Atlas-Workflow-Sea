@@ -251,7 +251,7 @@
       ]
     }
   },
+  "name": "Image Creation with OpenAI and Telegram",
   "active": false,
-  "tags": [],
-  "name": "Image Creation with OpenAI and Telegram"
+  "tags": []
 }

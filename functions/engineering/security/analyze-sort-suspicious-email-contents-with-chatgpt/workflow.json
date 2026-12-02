@@ -822,7 +822,7 @@
       ]
     }
   },
+  "name": "Analyze & Sort Suspicious Email Contents with ChatGPT",
   "active": false,
-  "tags": [],
-  "name": "Analyze & Sort Suspicious Email Contents with ChatGPT"
+  "tags": []
 }

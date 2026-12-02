@@ -528,7 +528,7 @@
       ]
     }
   },
+  "name": "Visualize SQL Agent queries with OpenAI and Quickchart.io",
   "active": false,
-  "tags": [],
-  "name": "Visualize SQL Agent queries with OpenAI and Quickchart.io"
+  "tags": []
 }

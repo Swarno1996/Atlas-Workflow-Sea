@@ -1144,7 +1144,7 @@
       ]
     }
   },
+  "name": "Customer Insights with Qdrant, Python and Information Extractor",
   "active": false,
-  "tags": [],
-  "name": "Customer Insights with Qdrant, Python and Information Extractor"
+  "tags": []
 }

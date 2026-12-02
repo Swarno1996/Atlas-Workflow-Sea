@@ -18,7 +18,10 @@ Each workflow folder holds `workflow.json` (import it in n8n: Workflows, Import 
 
 | Mark | Meaning |
 |---|---|
-| unit and e2e | built in GTM-Atlas or gtm-prospecting-engine; logic tested with fixtures and run in a real n8n against mock APIs |
+| unit and e2e | built in GTM-Atlas; logic tested with fixtures, and the workflow run in a real n8n against mock APIs |
+| unit and import | built in GTM-Atlas; logic tested with fixtures, imports into n8n 2.49.8; not run end to end |
+| engine tested, e2e | calls gtm-prospecting-engine, whose code has its own tests; the workflow was run in a real n8n against the engine in mock mode |
+| engine tested, import | calls gtm-prospecting-engine, whose code has its own tests; the workflow imports into n8n 2.49.8 |
 | lint and import | passes the GTM-Atlas linter and imports into n8n 2.49.8; not run against live services |
 | spec | a Langdock build spec: Langdock workflows are built in its editor |
 | linked only | the source has no license, so the workflow is linked, not stored |

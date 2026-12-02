@@ -125,7 +125,7 @@
       ]
     }
   },
+  "name": "AI agent chat",
   "active": false,
-  "tags": [],
-  "name": "AI agent chat"
+  "tags": []
 }

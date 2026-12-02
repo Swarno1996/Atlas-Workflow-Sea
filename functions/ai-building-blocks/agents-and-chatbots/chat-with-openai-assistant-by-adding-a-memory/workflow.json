@@ -329,7 +329,7 @@
       ]
     }
   },
+  "name": "Chat with OpenAI Assistant (by adding a memory)",
   "active": false,
-  "tags": [],
-  "name": "Chat with OpenAI Assistant (by adding a memory)"
+  "tags": []
 }

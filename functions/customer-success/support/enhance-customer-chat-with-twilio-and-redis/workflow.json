@@ -451,7 +451,7 @@
       ]
     }
   },
+  "name": "Enhance Customer Chat with Twilio and Redis",
   "active": false,
-  "tags": [],
-  "name": "Enhance Customer Chat with Twilio and Redis"
+  "tags": []
 }

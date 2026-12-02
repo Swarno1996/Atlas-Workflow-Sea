@@ -440,7 +440,7 @@
       ]
     }
   },
+  "name": "Classify new bugs in Linear with OpenAI's GPT-4",
   "active": false,
-  "tags": [],
-  "name": "Classify new bugs in Linear with OpenAI's GPT-4"
+  "tags": []
 }

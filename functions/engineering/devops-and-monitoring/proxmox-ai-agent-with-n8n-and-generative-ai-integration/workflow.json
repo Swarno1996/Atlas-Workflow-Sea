@@ -1103,7 +1103,7 @@
       ]
     }
   },
+  "name": "Proxmox AI Agent with n8n and Generative AI Integration",
   "active": false,
-  "tags": [],
-  "name": "Proxmox AI Agent with n8n and Generative AI Integration"
+  "tags": []
 }

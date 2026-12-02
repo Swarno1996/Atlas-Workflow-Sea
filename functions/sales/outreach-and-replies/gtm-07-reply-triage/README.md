@@ -8,7 +8,7 @@ Classifies replies to outbound, then stops, snoozes, suppresses or hands off. Au
 **Apps:** DataTable, Gmail, Slack  
 **AI:** AI nodes, OpenAI  
 **Credentials to create:** gmailOAuth2, hubspotAppToken, openAiApi, slackApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -51,6 +51,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-07-reply-triage
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-07-reply-triage
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

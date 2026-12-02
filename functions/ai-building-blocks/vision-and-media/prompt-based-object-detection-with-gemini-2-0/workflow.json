@@ -363,8 +363,8 @@
       ]
     }
   },
+  "name": "Prompt-based Object Detection with Gemini 2.0",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Prompt-based Object Detection with Gemini 2.0"
+  "meta": {}
 }

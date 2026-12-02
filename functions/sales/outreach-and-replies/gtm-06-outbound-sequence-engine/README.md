@@ -8,7 +8,7 @@ Sends the next due step for every active contact. State lives in a data table, s
 **Apps:** DataTable, Gmail  
 **AI:** none  
 **Credentials to create:** gmailOAuth2  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -45,6 +45,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-06-outbound-sequence-engine
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-06-outbound-sequence-engine
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

@@ -712,8 +712,8 @@
       ]
     }
   },
+  "name": "Flux AI Image Generator",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Flux AI Image Generator"
+  "meta": {}
 }

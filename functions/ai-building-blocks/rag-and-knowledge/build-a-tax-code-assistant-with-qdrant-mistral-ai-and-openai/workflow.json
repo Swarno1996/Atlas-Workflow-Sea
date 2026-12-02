@@ -1141,7 +1141,7 @@
       ]
     }
   },
+  "name": "Build a Tax Code Assistant with Qdrant, Mistral.ai and OpenAI",
   "active": false,
-  "tags": [],
-  "name": "Build a Tax Code Assistant with Qdrant, Mistral.ai and OpenAI"
+  "tags": []
 }

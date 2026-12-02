@@ -1161,7 +1161,7 @@
       ]
     }
   },
+  "name": "Venafi Cloud Slack Cert Bot",
   "active": false,
-  "tags": [],
-  "name": "Venafi Cloud Slack Cert Bot"
+  "tags": []
 }

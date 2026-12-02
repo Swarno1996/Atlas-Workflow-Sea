@@ -1140,8 +1140,8 @@
       ]
     }
   },
+  "name": "Extract data from resume and create PDF with Gotenberg",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Extract data from resume and create PDF with Gotenberg"
+  "meta": {}
 }

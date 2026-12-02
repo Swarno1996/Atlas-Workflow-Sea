@@ -336,7 +336,7 @@
       ]
     }
   },
+  "name": "Qualify replies from Pipedrive persons with AI",
   "active": false,
-  "tags": [],
-  "name": "Qualify replies from Pipedrive persons with AI"
+  "tags": []
 }

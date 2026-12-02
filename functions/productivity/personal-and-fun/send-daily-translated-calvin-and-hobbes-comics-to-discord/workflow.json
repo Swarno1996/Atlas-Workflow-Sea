@@ -244,8 +244,8 @@
       ]
     }
   },
+  "name": "Send daily translated Calvin and Hobbes Comics to Discord",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Send daily translated Calvin and Hobbes Comics to Discord"
+  "meta": {}
 }

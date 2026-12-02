@@ -29,16 +29,16 @@ CRM hygiene, reporting, analytics and data movement for revenue teams.
 
 | Workflow | What it does | Tool | Apps | Checked |
 |---|---|---|---|---|
-| [GTM 04: Error alerts](reliability/gtm-04-error-alerts/README.md) | GTM 04: Error alerts | n8n | Gmail | unit and e2e |
-| [GTM-00 Error alerts](reliability/gtm-00-error-alerts/README.md) | Every GTM flow points its error workflow here. One readable Slack alert per failed execution. | n8n | Slack | unit and e2e |
-| [GTM-00b Silent workflow watch](reliability/gtm-00b-silent-workflow-watch/README.md) | Finds active flows that stopped running without failing. Missing runs never reach an error workflow, so this checks them daily. | n8n | Slack | unit and e2e |
+| [GTM 04: Error alerts](reliability/gtm-04-error-alerts/README.md) | GTM 04: Error alerts | n8n | Gmail | engine tested, import |
+| [GTM-00 Error alerts](reliability/gtm-00-error-alerts/README.md) | Every GTM flow points its error workflow here. One readable Slack alert per failed execution. | n8n | Slack | unit and import |
+| [GTM-00b Silent workflow watch](reliability/gtm-00b-silent-workflow-watch/README.md) | Finds active flows that stopped running without failing. Missing runs never reach an error workflow, so this checks them daily. | n8n | Slack | unit and import |
 
 ## Reporting and analytics
 
 | Workflow | What it does | Tool | Apps | Checked |
 |---|---|---|---|---|
-| [GTM 03: Daily funnel digest](reporting-and-analytics/gtm-03-daily-funnel-digest/README.md) | GTM 03: Daily funnel digest | n8n | Gmail | unit and e2e |
+| [GTM 03: Daily funnel digest](reporting-and-analytics/gtm-03-daily-funnel-digest/README.md) | GTM 03: Daily funnel digest | n8n | Gmail | engine tested, e2e |
 | [GTM L1: Weekly prospecting run with summary](reporting-and-analytics/gtm-l1-weekly-prospecting-run-with-summary/README.md) | GTM L1: Weekly prospecting run with summary | langdock | Langdock; gtm-prospecting-engine | spec |
-| [GTM-11 Daily funnel digest](reporting-and-analytics/gtm-11-daily-funnel-digest/README.md) | Every weekday morning: new contacts, new deals and meetings in the last 24 hours. Zero or below minimum is an ALERT, which catches the failures that... | n8n | Slack | unit and e2e |
+| [GTM-11 Daily funnel digest](reporting-and-analytics/gtm-11-daily-funnel-digest/README.md) | Every weekday morning: new contacts, new deals and meetings in the last 24 hours. Zero or below minimum is an ALERT, which catches the failures that... | n8n | Slack | unit and import |
 | [Visualize SQL Agent queries with OpenAI and Quickchart.io](reporting-and-analytics/visualize-sql-agent-queries-with-openai-and-quickchart-io/README.md) | Creates visualizations from SQL queries using OpenAI and Quickchart.io. | n8n | AI nodes; OpenAI | lint and import |
 | [🤖🧑‍💻 AI Agent for Top n8n Creators Leaderboard Reporting](reporting-and-analytics/ai-agent-for-top-n8n-creators-leaderboard-reporting/README.md) | AI Agent for n8n Creator Leaderboard Stats https://github.com/teds-tech-talks/n8n-community-leaderboard Tool Call for n8n Creators Stats... | n8n | Gmail; Google Drive; ReadWriteFile; Telegram | lint and import |

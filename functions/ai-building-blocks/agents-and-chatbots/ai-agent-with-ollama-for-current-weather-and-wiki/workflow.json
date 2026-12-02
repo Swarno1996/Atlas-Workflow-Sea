@@ -230,7 +230,7 @@
       ]
     }
   },
+  "name": "AI Agent with Ollama for current weather and wiki",
   "active": false,
-  "tags": [],
-  "name": "AI Agent with Ollama for current weather and wiki"
+  "tags": []
 }

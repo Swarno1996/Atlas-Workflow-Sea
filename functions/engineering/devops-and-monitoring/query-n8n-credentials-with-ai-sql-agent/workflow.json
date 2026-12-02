@@ -296,7 +296,7 @@
       ]
     }
   },
+  "name": "Query n8n Credentials with AI SQL Agent",
   "active": false,
-  "tags": [],
-  "name": "Query n8n Credentials with AI SQL Agent"
+  "tags": []
 }

@@ -116,7 +116,7 @@
       ]
     }
   },
+  "name": "Chat with OpenAI's GPT via a simple Telegram Bot",
   "active": false,
-  "tags": [],
-  "name": "Chat with OpenAI's GPT via a simple Telegram Bot"
+  "tags": []
 }

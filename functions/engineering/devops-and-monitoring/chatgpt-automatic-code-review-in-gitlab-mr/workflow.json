@@ -401,8 +401,8 @@
       ]
     }
   },
+  "name": "ChatGPT Automatic Code Review in Gitlab MR",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "ChatGPT Automatic Code Review in Gitlab MR"
+  "meta": {}
 }

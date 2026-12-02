@@ -123,8 +123,8 @@
       ]
     }
   },
+  "name": "Analyze feedback using AWS Comprehend",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Analyze feedback using AWS Comprehend"
+  "meta": {}
 }

@@ -1393,8 +1393,8 @@
       ]
     }
   },
+  "name": "AI Agent to chat with Airtable and analyze data",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "AI Agent to chat with Airtable and analyze data"
+  "meta": {}
 }

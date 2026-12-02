@@ -1532,8 +1532,8 @@
       ]
     }
   },
+  "name": "Email Subscription Service with n8n Forms, Airtable and AI",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Email Subscription Service with n8n Forms, Airtable and AI"
+  "meta": {}
 }

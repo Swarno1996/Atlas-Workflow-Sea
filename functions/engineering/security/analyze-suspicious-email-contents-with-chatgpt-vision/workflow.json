@@ -594,7 +594,7 @@
       ]
     }
   },
+  "name": "Analyze Suspicious Email Contents with ChatGPT Vision",
   "active": false,
-  "tags": [],
-  "name": "Analyze Suspicious Email Contents with ChatGPT Vision"
+  "tags": []
 }

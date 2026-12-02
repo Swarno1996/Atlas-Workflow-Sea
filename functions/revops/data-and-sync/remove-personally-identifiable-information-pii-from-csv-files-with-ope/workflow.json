@@ -328,7 +328,7 @@
       ]
     }
   },
+  "name": "Remove Personally Identifiable Information (PII) from CSV Files with OpenAI",
   "active": false,
-  "tags": [],
-  "name": "Remove Personally Identifiable Information (PII) from CSV Files with OpenAI"
+  "tags": []
 }

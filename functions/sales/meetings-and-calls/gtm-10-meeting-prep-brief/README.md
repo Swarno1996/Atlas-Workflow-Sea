@@ -8,7 +8,7 @@ Thirty to ninety minutes before an external meeting, the rep gets a short brief 
 **Apps:** Google Calendar, Slack  
 **AI:** AI nodes, OpenAI  
 **Credentials to create:** googleCalendarOAuth2Api, hubspotAppToken, openAiApi, slackApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -46,6 +46,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-10-meeting-prep-brief
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-10-meeting-prep-brief
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

@@ -8,7 +8,7 @@ GTM 02: Dialfire call outcome to CRM
 **Apps:** core nodes only  
 **AI:** none  
 **Credentials to create:** httpHeaderAuth  
-**Checked:** unit and e2e
+**Checked:** engine tested, e2e
 
 ```mermaid
 flowchart LR

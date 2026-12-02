@@ -28,6 +28,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-02-score-accounts
+GTM-Atlas (MIT), logic tested with fixtures and run end to end in n8n. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-02-score-accounts
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

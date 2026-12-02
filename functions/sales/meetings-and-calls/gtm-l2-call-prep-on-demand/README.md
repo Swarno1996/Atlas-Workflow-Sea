@@ -1,6 +1,6 @@
 # GTM L2: Call prep on demand
 
-A Langdock workflow, given as a build spec: Langdock workflows are built in its editor, so this folder holds the nodes and settings in order, not an import file.
+A Langdock workflow, given as a build spec: Langdock workflows are built in its editor, so this folder holds the nodes and settings, not an import file. The graph lists the steps in build order; branches are in the spec.
 
 **Function:** Sales / meetings and calls  
 **Tool:** Langdock  

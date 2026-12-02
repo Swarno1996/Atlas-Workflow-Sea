@@ -590,7 +590,7 @@
       ]
     }
   },
+  "name": "Compose reply draft in Gmail with OpenAI Assistant",
   "tags": [],
-  "meta": {},
-  "name": "Compose reply draft in Gmail with OpenAI Assistant"
+  "meta": {}
 }

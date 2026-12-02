@@ -8,7 +8,7 @@ Weekly check of every champion's current employer. A move opens a door at the ne
 **Apps:** DataTable, Slack  
 **AI:** none  
 **Credentials to create:** httpHeaderAuth, hubspotAppToken, slackApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -46,6 +46,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-09-champion-job-change-watch
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-09-champion-job-change-watch
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

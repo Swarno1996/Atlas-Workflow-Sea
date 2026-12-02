@@ -209,8 +209,8 @@
       ]
     }
   },
+  "name": "Summarize YouTube Videos from Transcript",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Summarize YouTube Videos from Transcript"
+  "meta": {}
 }

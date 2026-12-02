@@ -934,7 +934,7 @@
       ]
     }
   },
+  "name": "Build a Financial Documents Assistant using Qdrant and Mistral.ai",
   "active": false,
-  "tags": [],
-  "name": "Build a Financial Documents Assistant using Qdrant and Mistral.ai"
+  "tags": []
 }

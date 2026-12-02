@@ -145,8 +145,8 @@
       ]
     }
   },
+  "name": "Detect toxic language in Telegram messages",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Detect toxic language in Telegram messages"
+  "meta": {}
 }

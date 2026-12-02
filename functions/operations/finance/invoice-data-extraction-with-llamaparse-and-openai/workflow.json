@@ -985,7 +985,7 @@
       ]
     }
   },
+  "name": "Invoice data extraction with LlamaParse and OpenAI",
   "active": false,
-  "tags": [],
-  "name": "Invoice data extraction with LlamaParse and OpenAI"
+  "tags": []
 }

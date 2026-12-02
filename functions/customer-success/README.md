@@ -28,7 +28,7 @@ Support, onboarding, feedback, retention and expansion.
 | Workflow | What it does | Tool | Apps | Checked |
 |---|---|---|---|---|
 | [ClientFlow Lite - Client Onboarding Automation](onboarding-and-retention/clientflow-lite-client-onboarding-automation/README.md) | Client submits a form, receives a welcome email, and gets added to a Google Sheets pipeline automatically. Simple onboarding workflow. | n8n | Gmail; Google Sheets | lint and import |
-| [GTM-09 Champion job change watch](onboarding-and-retention/gtm-09-champion-job-change-watch/README.md) | Weekly check of every champion's current employer. A move opens a door at the new company and flags a risk at the old account; both go to the owner. | n8n | DataTable; Slack | unit and e2e |
+| [GTM-09 Champion job change watch](onboarding-and-retention/gtm-09-champion-job-change-watch/README.md) | Weekly check of every champion's current employer. A move opens a door at the new company and flags a risk at the old account; both go to the owner. | n8n | DataTable; Slack | unit and import |
 
 ## Support
 

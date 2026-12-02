@@ -545,8 +545,8 @@
       ]
     }
   },
+  "name": "AI Agent for project management and meetings with Airtable and Fireflies",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "AI Agent for project management and meetings with Airtable and Fireflies"
+  "meta": {}
 }

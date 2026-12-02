@@ -14,7 +14,7 @@ Market, competitor and web research.
 | Workflow | What it does | Tool | Apps | Checked |
 |---|---|---|---|---|
 | [Competitors Analysis - Perplexity Pro API Integration](https://github.com/josepino/n8n-competitor-analysis) (linked) |  | n8n |  | linked only |
-| [GTM-01 Competitor brief](competitor-and-market/gtm-01-competitor-brief/README.md) | Weekly cited brief on each competitor, with what changed since last week first. Snapshots are kept, so change is measured, not guessed. | n8n | DataTable; Gmail | unit and e2e |
+| [GTM-01 Competitor brief](competitor-and-market/gtm-01-competitor-brief/README.md) | Weekly cited brief on each competitor, with what changed since last week first. Snapshots are kept, so change is measured, not guessed. | n8n | DataTable; Gmail | unit and import |
 | [GTM-12 Hiring signal watch](competitor-and-market/gtm-12-hiring-signal-watch/README.md) | Daily read of public job boards (Greenhouse, Lever, Ashby) for target accounts. New roles that match your buyer personas become signals for GTM-02... | n8n | DataTable; Slack | unit and e2e |
 | [HN Who is Hiring Scrape](competitor-and-market/hn-who-is-hiring-scrape/README.md) | HN Who is Hiring Scrape. See the sticky notes in the workflow for setup. | n8n | Airtable | lint and import |
 | [PODCAST - LOCAL MARKET RESEARCH](https://github.com/the-vibe-marketers/local_market_research_n8n) (linked) | Data input + Google Map scraping Categorizing data and filtering thew ones we need to calulate score cards for market research Calculating scores... | n8n |  | linked only |

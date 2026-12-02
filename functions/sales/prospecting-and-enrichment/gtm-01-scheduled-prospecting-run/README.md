@@ -8,7 +8,7 @@ GTM 01: Scheduled prospecting run
 **Apps:** Gmail  
 **AI:** none  
 **Credentials to create:** gmailOAuth2, httpHeaderAuth  
-**Checked:** unit and e2e
+**Checked:** engine tested, e2e
 
 ```mermaid
 flowchart LR

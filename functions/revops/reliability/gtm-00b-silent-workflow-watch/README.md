@@ -8,7 +8,7 @@ Finds active flows that stopped running without failing. Missing runs never reac
 **Apps:** Slack  
 **AI:** none  
 **Credentials to create:** httpHeaderAuth, slackApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -36,6 +36,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-00b-silent-workflow-watch
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-00b-silent-workflow-watch
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

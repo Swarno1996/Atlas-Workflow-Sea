@@ -473,7 +473,7 @@
       ]
     }
   },
+  "name": "Detect hallucinations using specialised Ollama model bespoke-minicheck",
   "active": false,
-  "tags": [],
-  "name": "Detect hallucinations using specialised Ollama model bespoke-minicheck"
+  "tags": []
 }

@@ -8,7 +8,7 @@ Weekly cited brief on each competitor, with what changed since last week first. 
 **Apps:** DataTable, Gmail  
 **AI:** none  
 **Credentials to create:** gmailOAuth2, perplexityApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -38,6 +38,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-01-competitor-brief
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-01-competitor-brief
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

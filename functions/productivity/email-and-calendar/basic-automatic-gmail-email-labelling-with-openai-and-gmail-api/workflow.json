@@ -342,8 +342,8 @@
       ]
     }
   },
+  "name": "Basic Automatic Gmail Email Labelling with OpenAI and Gmail API",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Basic Automatic Gmail Email Labelling with OpenAI and Gmail API"
+  "meta": {}
 }

@@ -1296,8 +1296,8 @@
       ]
     }
   },
+  "name": "AI Data Extraction with Dynamic Prompts and Baserow",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "AI Data Extraction with Dynamic Prompts and Baserow"
+  "meta": {}
 }

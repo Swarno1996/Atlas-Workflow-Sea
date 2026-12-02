@@ -1619,8 +1619,8 @@
       ]
     }
   },
+  "name": "AI Data Extraction with Dynamic Prompts and Airtable",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "AI Data Extraction with Dynamic Prompts and Airtable"
+  "meta": {}
 }

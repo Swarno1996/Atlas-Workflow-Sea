@@ -593,7 +593,7 @@
       ]
     }
   },
+  "name": "Chat with PDF docs using AI (quoting sources)",
   "active": false,
-  "tags": [],
-  "name": "Chat with PDF docs using AI (quoting sources)"
+  "tags": []
 }

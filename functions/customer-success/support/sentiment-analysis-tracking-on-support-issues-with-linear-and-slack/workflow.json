@@ -748,8 +748,8 @@
       ]
     }
   },
+  "name": "Sentiment Analysis Tracking on Support Issues with Linear and Slack",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Sentiment Analysis Tracking on Support Issues with Linear and Slack"
+  "meta": {}
 }

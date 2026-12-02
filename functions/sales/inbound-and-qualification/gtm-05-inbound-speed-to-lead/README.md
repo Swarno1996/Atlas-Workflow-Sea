@@ -8,7 +8,7 @@ Website and form leads: guard the payload, answer the caller at once, dedupe, wr
 **Apps:** DataTable, Slack  
 **AI:** none  
 **Credentials to create:** hubspotAppToken, slackApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -51,6 +51,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-05-inbound-speed-to-lead
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-05-inbound-speed-to-lead
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

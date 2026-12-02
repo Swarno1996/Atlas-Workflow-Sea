@@ -172,8 +172,8 @@
       ]
     }
   },
+  "name": "Query Perplexity AI from your n8n workflows",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Query Perplexity AI from your n8n workflows"
+  "meta": {}
 }

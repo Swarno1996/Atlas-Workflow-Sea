@@ -271,7 +271,7 @@
       ]
     }
   },
+  "name": "AI chat with any data source (using the n8n workflow tool)",
   "active": false,
-  "tags": [],
-  "name": "AI chat with any data source (using the n8n workflow tool)"
+  "tags": []
 }

@@ -887,8 +887,8 @@
       ]
     }
   },
+  "name": "Deduplicate Scraping AI Grants for Eligibility using AI",
   "active": false,
   "tags": [],
-  "meta": {},
-  "name": "Deduplicate Scraping AI Grants for Eligibility using AI"
+  "meta": {}
 }

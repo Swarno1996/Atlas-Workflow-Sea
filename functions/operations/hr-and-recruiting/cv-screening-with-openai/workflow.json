@@ -267,7 +267,7 @@
       ]
     }
   },
+  "name": "CV Screening with OpenAI",
   "active": false,
-  "tags": [],
-  "name": "CV Screening with OpenAI"
+  "tags": []
 }

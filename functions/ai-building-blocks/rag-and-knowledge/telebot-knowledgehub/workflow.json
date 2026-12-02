@@ -409,7 +409,7 @@
     "templateId": "voice_assistant_agent_with_telegram",
     "templateCredsSetupCompleted": true
   },
+  "name": "TeleBot_KnowledgeHub",
   "active": false,
-  "tags": [],
-  "name": "TeleBot_KnowledgeHub"
+  "tags": []
 }

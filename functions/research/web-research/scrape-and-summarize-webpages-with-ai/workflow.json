@@ -390,7 +390,7 @@
       ]
     }
   },
+  "name": "Scrape and summarize webpages with AI",
   "active": false,
-  "tags": [],
-  "name": "Scrape and summarize webpages with AI"
+  "tags": []
 }

@@ -8,7 +8,7 @@ GTM 04: Error alerts
 **Apps:** Gmail  
 **AI:** none  
 **Credentials to create:** gmailOAuth2  
-**Checked:** unit and e2e
+**Checked:** engine tested, import
 
 ```mermaid
 flowchart LR

@@ -8,7 +8,7 @@ Every weekday morning: new contacts, new deals and meetings in the last 24 hours
 **Apps:** Slack  
 **AI:** none  
 **Credentials to create:** hubspotAppToken, slackApi  
-**Checked:** unit and e2e
+**Checked:** unit and import
 
 ```mermaid
 flowchart LR
@@ -36,6 +36,6 @@ flowchart LR
 
 ## Credit
 
-GTM-Atlas (MIT), built and tested with fixtures and an n8n end to end run. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-11-daily-funnel-digest
+GTM-Atlas (MIT), logic tested with fixtures. Original: https://github.com/Swarno1996/GTM-Atlas/tree/main/flows/gtm-11-daily-funnel-digest
 
 License: MIT. Changes here: credential ids, pinned data and instance ids removed; nothing else.

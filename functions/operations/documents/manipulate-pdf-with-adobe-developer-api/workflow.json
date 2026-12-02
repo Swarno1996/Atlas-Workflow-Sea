@@ -647,7 +647,7 @@
       ]
     }
   },
+  "name": "Manipulate PDF with Adobe developer API",
   "active": false,
-  "tags": [],
-  "name": "Manipulate PDF with Adobe developer API"
+  "tags": []
 }

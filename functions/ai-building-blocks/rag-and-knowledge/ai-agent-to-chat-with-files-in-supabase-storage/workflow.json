@@ -909,7 +909,7 @@
       ]
     }
   },
+  "name": "AI Agent To Chat With Files In Supabase Storage",
   "active": false,
-  "tags": [],
-  "name": "AI Agent To Chat With Files In Supabase Storage"
+  "tags": []
 }
